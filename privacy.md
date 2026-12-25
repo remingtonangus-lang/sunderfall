@@ -5,7 +5,7 @@ title: Sunderfall privacy policy
 # Sunderfall privacy policy
 
 
-**Publisher:** Remington Wilbur · **Contact:** sunderfall.support@gmail.com · **Last updated:** November 24, 2026
+**Publisher:** Remington Wilbur · **Contact:** sunderfall.support@gmail.com · **Last updated:** December 24, 2026
 
 ## What Sunderfall collects
 
@@ -22,7 +22,8 @@ A report holds:
   account, your name or your headset; reinstalling the app makes a new one. It lets the developer tell one player's
   reports apart and limit how many a player can send (5 a day).
 - **Game details:** the game's version, where you were in your world (position, direction, biome, the world's seed),
-  what you held and were looking at, the game mode, health, time of day, weather and frame rate.
+  what you held, were riding and were looking at, the game mode, health, time of day, weather, your view distance and
+  frame rate.
 
 Reports go over HTTPS to a Google Apps Script web app run by the developer, which emails each one to the developer and
 keeps it in a private spreadsheet in the developer's Google account (Google's privacy policy covers that service). They
