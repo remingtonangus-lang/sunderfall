@@ -48,12 +48,22 @@ send nothing anywhere.
 
 ## Platform services
 
-If the store build checks that you own the app, it uses the headset platform's own entitlement service. That service
-is covered by the platform holder's privacy policy, and Sunderfall receives only a yes or no answer.
+The store build asks the headset platform (Meta) two things when it starts. Meta's own privacy policy covers how Meta
+answers them.
+
+- **Whether you own the app.** Sunderfall receives a yes or no.
+- **The age range of your Meta account**, because laws such as California's Digital Age Assurance Act ask apps to request
+  it. Meta answers with a range (child, teen, adult or unknown), never with a birth date. If there was no answer, the game
+  asks again when you open the report screen. Of your age range the game keeps only whether you are a child, in memory
+  until it closes. It is never saved or sent, and it is not part of a report. For a child, reports are switched off (see
+  Children). For everyone else, and when you are offline, nothing changes.
 
 ## Children
 
-Sunderfall does not knowingly collect personal information from anyone, including children under 13.
+Sunderfall is meant for players of 13 and over and does not knowingly collect personal information from children under 13.
+If Meta says that the player is a child (10 to 12, or the age that applies in your region), the game itself stays the same,
+but the report screen is taken away and a report still waiting on the headset is deleted unsent. If a child has sent a
+report, a parent can have it deleted by writing to the contact address above.
 
 ## Changes
 
