@@ -5,7 +5,7 @@ title: Sunderfall privacy policy
 # Sunderfall privacy policy
 
 
-**Publisher:** Remington Wilbur · **Contact:** sunderfall.support@gmail.com · **Last updated:** December 24, 2026
+**Publisher:** Remington Wilbur · **Contact:** sunderfall.support@gmail.com · **Last updated:** December 28, 2026
 
 ## What Sunderfall collects
 
